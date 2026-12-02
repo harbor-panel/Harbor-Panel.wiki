@@ -13,13 +13,13 @@
 ### Websites, DNS and mail
 - [Websites](https://github.com/harbor-panel/Harbor-Panel/wiki/Websites)
 - [DNS](https://github.com/harbor-panel/Harbor-Panel/wiki/DNS)
-- [Mail (Dutch)](https://github.com/harbor-panel/Harbor-Panel/wiki/Mail)
+- [Mail](https://github.com/harbor-panel/Harbor-Panel/wiki/Mail)
 
 ### Keep it safe
 - [Backups](https://github.com/harbor-panel/Harbor-Panel/wiki/Backups)
 - [Disaster Recovery](https://github.com/harbor-panel/Harbor-Panel/wiki/Disaster-Recovery)
 - [Monitoring](https://github.com/harbor-panel/Harbor-Panel/wiki/Monitoring)
-- [System Status (Dutch)](https://github.com/harbor-panel/Harbor-Panel/wiki/System-Status)
+- [System Status](https://github.com/harbor-panel/Harbor-Panel/wiki/System-Status)
 
 ### Grow
 - [Multi Node](https://github.com/harbor-panel/Harbor-Panel/wiki/Multi-Node)
